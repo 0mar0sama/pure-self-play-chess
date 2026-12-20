@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pure-self-play-chess"
+version = "0.1.0"
+description = "AlphaZero-style pure self-play chess engine learned from zero human data"
+authors = [{name = "Omar Osama"}]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "chess>=1.10,<2",
+  "numpy>=1.26,<3",
+  "torch>=2.2,<3",
+  "tqdm>=4.66,<5",
+]
+
+[project.scripts]
+azchess = "azchess.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
