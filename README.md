@@ -46,25 +46,26 @@ Protocol: 20 games, alternating colors, 24 MCTS simulations/move, 8 random openi
 | 1,200 | 47.5% (W0 D19 L1) |
 | 1,400 | 50.0% (W0 D20 L0) |
 | 1,600 | 52.5% (W1 D19 L0) — first arena win |
-| 2,400 | **57.5% (W4 D15 L1)** |
+| 2,400 | 57.5% (W4 D15 L1) |
+| 4,000 | **75.0% (W10 D10 L0)** — undefeated, 10 wins |
 
-Head-to-head: the 2,400-game checkpoint also beats the 1,600-game checkpoint **55%** (W3 D16 L1), confirming the improvement is real and not just baseline noise.
+Head-to-head: the 4,000-game checkpoint also beats its own ancestors — **67.5%** vs. 1,400 (W8 D11 L1), **65.0%** vs. 1,600 (W6 D14 L0), and **60.0%** vs. 2,400 (W5 D14 L1) — confirming the improvement is real and not just baseline noise. The 2,400 → 4,000 jump against generation 1 (+17.5 points) is larger than all previous jumps combined.
 
-### Stockfish measurement (2,400 games)
+### Stockfish measurement (4,000 games)
 
 Stockfish 19 was used purely as a measuring instrument:
 
-| Opponent | Result (20 games) |
-|---|---|
-| Stockfish, UCI_Elo 1320 (its minimum) | W0 D0 L20 |
-| Stockfish Skill 0 + 30% random moves | W0 D0 L20 |
-| Stockfish Skill 0 + 50% random moves | W1 D6 L13 (20%) |
+| Opponent | Result at 2,400 games | Result at 4,000 games |
+|---|---|---|
+| Stockfish, UCI_Elo 1320 (its minimum) | W0 D0 L20 | W0 D0 L20 |
+| Stockfish Skill 0 + 30% random moves | W0 D0 L20 | **W0 D3 L17 (7.5%)** — first points at this rung |
+| Stockfish Skill 0 + 50% random moves | W1 D6 L13 (20%) | **W3 D9 L8 (37.5%)** |
 
-Estimated strength at 2,400 games: **roughly 400–600 Elo** (estimate, based on the weakened-Stockfish results above). Weak by human standards — but it got there knowing nothing except the rules.
+Estimated strength at 4,000 games: **roughly 650–800 Elo** (estimate, based on the weakened-Stockfish results above; there is no direct calibration below Stockfish's 1320 floor). Weak by human standards — but it got there knowing nothing except the rules.
 
 ### Current status
 
-As of 2026-12-20, training is running on a laptop (WSL, CPU) toward **4,000 self-play games** (~3,250 reached when this README was written). Each 25-game chunk takes ~260 seconds, with ~47% of self-play games ending decisively — healthy fighting chess, and a clear signal the value network is learning from real wins and losses rather than draws.
+As of 2026-12-21, the laptop training run has reached **4,000 self-play games** and the full arena/Stockfish gauntlet above has been measured on the laptop (WSL, CPU). Each 25-game chunk took ~272 seconds on average, with ~41.5% of self-play games ending decisively across the 2,425–4,000 segment — healthy fighting chess, and a clear signal the value network is learning from real wins and losses rather than draws. Next steps are on the roadmap below (multiprocessing self-play, a larger 4×64 GPU branch, persistent replay).
 
 ## Lessons learned the hard way
 
