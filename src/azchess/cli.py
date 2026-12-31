@@ -10,7 +10,7 @@ from .config import Config
 from .generation import train_generation
 from .model import PolicyValueNetwork
 from .replay import ReplayBuffer
-from .train import load_checkpoint
+from .train import load_checkpoint, refuse_if_recipe_checkpoint
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -37,6 +37,7 @@ def build_parser() -> argparse.ArgumentParser:
     train.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     train.add_argument("--resume", default=None, help="Checkpoint to resume from")
     train.add_argument("--checkpoint", default="checkpoints/generation-0001.pt")
+    train.add_argument("--workers", type=int, default=1, help="Self-play worker processes")
     train.add_argument("--no-progress", action="store_true", help="Disable tqdm progress bars")
     train.add_argument("--metrics", default="checkpoints/generation-0001.json")
     return parser
@@ -55,6 +56,7 @@ def main() -> None:
     games_played_before = 0
     if args.resume:
         model, checkpoint = load_checkpoint(args.resume, device=args.device)
+        refuse_if_recipe_checkpoint(checkpoint, "azchess.cli train")
         config = model.config
         config.simulations = args.simulations
         config.max_plies = args.max_plies
@@ -109,6 +111,7 @@ def main() -> None:
         device=args.device,
         rng=rng,
         show_progress=not args.no_progress,
+        workers=args.workers,
     )
     print(json.dumps(metrics, indent=2))
     print(f"parameters={model.parameter_count()}")

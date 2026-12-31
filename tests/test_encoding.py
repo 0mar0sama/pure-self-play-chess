@@ -12,7 +12,7 @@ from azchess.encoding import POLICY_SIZE, decode_move, encode_board, legal_move_
 class EncodingTests(unittest.TestCase):
     def test_board_shape(self):
         planes = encode_board(chess.Board())
-        self.assertEqual(planes.shape, (18, 8, 8))
+        self.assertEqual(planes.shape, (20, 8, 8))
         self.assertEqual(float(planes[0].sum()), 8.0)  # Own pawns.
         self.assertEqual(float(planes[6].sum()), 8.0)  # Opponent pawns.
 

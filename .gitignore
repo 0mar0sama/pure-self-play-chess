@@ -1,29 +1,13 @@
-# Python
+checkpoints/
+backups/
+*.pt
+*.onnx
+*.npz
+*.log
+*.jsonl
+*.pid
 __pycache__/
-*.py[cod]
 .pytest_cache/
-.ipynb_checkpoints/
-
-# Environments
+target/
 .venv/
 venv/
-env/
-
-# Training artifacts (checkpoints are large; publish milestones via GitHub Releases)
-checkpoints/
-*.pt
-*.pth
-*.onnx
-data/
-runs/
-replay*.npz
-replay*.pkl
-*.jsonl
-
-# Logs
-*.log
-
-# OS / editor
-.DS_Store
-.vscode/
-.idea/

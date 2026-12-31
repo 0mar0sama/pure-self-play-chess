@@ -1,0 +1,17 @@
+[package]
+name = "rust-engine"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+# ONNX Runtime inference (same math, faster runner). Optional because
+# ort downloads prebuilt binaries (cdn.pyke.io; 403 on Muse VM earlier,
+# may work on Omar's laptop). Default build stays tract-only.
+ort = ["dep:ort"]
+
+[dependencies]
+serde_json = "1.0.157"
+shakmaty = "0.30.3"
+tract-onnx = "0.23.12"
+tract-linalg = { version = "0.23.12", features = ["multithread-mm"] }
+ort = { version = "=2.0.0-rc.15", optional = true }

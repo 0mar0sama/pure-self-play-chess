@@ -1,0 +1,1446 @@
+[
+  {
+    "checkpoint": "checkpoints/grown4x64-fixed-v6/checkpoint-100000.pt",
+    "checkpoint_sha256": "5303b4828135d3f4a4824f649fcd30f3e27fafe2503aefa2e71836e1299c61f6",
+    "suite_version": "tactical-v1-12cases",
+    "suite_hash": "f350f791662ce7427642c857a2f7d308a3b2e6fe32c90e140f8a47410797fc5a",
+    "search_delta": {
+      "measurement_search": "Python MCTS, fresh root every move (carried visits 0), no forced playouts, no Dirichlet noise, deterministic argmax-visit move choice after the sampled opening",
+      "training_search": "Rust MCTS with forced playouts (budget 12, uniform floor 4), tree reuse (carried-visit fraction ~0.36-0.42), Dirichlet noise and temperature move choice in self-play",
+      "implication": "arena/tactical/Stockfish numbers measure the net under measurement search at the stated sims, not under the training search that generated the data"
+    },
+    "weights_requested": "both",
+    "weights_variant": "ema",
+    "weights_actual": "ema",
+    "has_ema": true,
+    "games_played": 100000,
+    "c_puct": 0.8,
+    "fpu_reduction": 0.2,
+    "opening_priors": {
+      "b4": 0.0009983947966247797,
+      "e4": 0.0012306973803788424,
+      "d4": 0.02508404292166233,
+      "c4": 0.002736586844548583,
+      "c3": 0.0035059992223978043,
+      "Nf3": 0.004343540873378515,
+      "Nc3": 0.006290480028837919
+    },
+    "opening_top": "h4",
+    "start_value": -0.0024319589138031006,
+    "uniqueness": [
+      {
+        "case": "back-rank rook",
+        "unique": true,
+        "accepted": [
+          "Ra8#"
+        ],
+        "equally_good": [
+          "Ra8#"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "back-rank rook (black)",
+        "unique": true,
+        "accepted": [
+          "Ra1#"
+        ],
+        "equally_good": [
+          "Ra1#"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "queen corner",
+        "unique": true,
+        "accepted": [
+          "Qa8#"
+        ],
+        "equally_good": [
+          "Qa8#"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "queen back rank",
+        "unique": true,
+        "accepted": [
+          "Qd8#"
+        ],
+        "equally_good": [
+          "Qd8#"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "rook back rank",
+        "unique": true,
+        "accepted": [
+          "Re8#"
+        ],
+        "equally_good": [
+          "Re8#"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "scholar's mate",
+        "unique": true,
+        "accepted": [
+          "Qxf7#"
+        ],
+        "equally_good": [
+          "Qxf7#"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "fool's mate",
+        "unique": true,
+        "accepted": [
+          "Qh4#"
+        ],
+        "equally_good": [
+          "Qh4#"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "knight mate",
+        "unique": true,
+        "accepted": [
+          "Nf7#"
+        ],
+        "equally_good": [
+          "Nf7#"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "ladder mate in 2",
+        "unique": true,
+        "accepted": [
+          "Ra7",
+          "Rb7"
+        ],
+        "equally_good": [
+          "Ra7",
+          "Rb7"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "free queen (pawn)",
+        "unique": true,
+        "accepted": [
+          "exd5"
+        ],
+        "equally_good": [
+          "exd5"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "free rook (bishop)",
+        "unique": true,
+        "accepted": [
+          "Bxd4"
+        ],
+        "equally_good": [
+          "Bxd4"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "free queen (knight)",
+        "unique": true,
+        "accepted": [
+          "Nxf3"
+        ],
+        "equally_good": [
+          "Nxf3"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      }
+    ],
+    "by_sims": {
+      "24": {
+        "hits": 5,
+        "total": 12,
+        "cases": [
+          {
+            "case": "back-rank rook",
+            "kind": "mate1",
+            "fen": "6k1/5ppp/8/8/8/8/8/R5K1 w - - 0 1",
+            "solutions": [
+              "Ra8#"
+            ],
+            "played": "Ra7",
+            "pass": false,
+            "solution_visit_share": 0.08333333333333333,
+            "solution_rank": 2,
+            "solution_prior": 0.07902269065380096,
+            "solution_prior_sum": 0.07902269065380096
+          },
+          {
+            "case": "back-rank rook (black)",
+            "kind": "mate1",
+            "fen": "r5k1/8/8/8/8/8/5PPP/6K1 b - - 0 1",
+            "solutions": [
+              "Ra1#"
+            ],
+            "played": "Ra2",
+            "pass": false,
+            "solution_visit_share": 0.08333333333333333,
+            "solution_rank": 2,
+            "solution_prior": 0.07902268320322037,
+            "solution_prior_sum": 0.07902268320322037
+          },
+          {
+            "case": "queen corner",
+            "kind": "mate1",
+            "fen": "7k/6pp/8/8/8/8/8/Q5K1 w - - 0 1",
+            "solutions": [
+              "Qa8#"
+            ],
+            "played": "Kf2",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 6,
+            "solution_prior": 0.05081876739859581,
+            "solution_prior_sum": 0.05081876739859581
+          },
+          {
+            "case": "queen back rank",
+            "kind": "mate1",
+            "fen": "6k1/5ppp/8/8/8/8/8/3Q2K1 w - - 0 1",
+            "solutions": [
+              "Qd8#"
+            ],
+            "played": "Qd7",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 9,
+            "solution_prior": 0.057098813354969025,
+            "solution_prior_sum": 0.057098813354969025
+          },
+          {
+            "case": "rook back rank",
+            "kind": "mate1",
+            "fen": "6k1/5ppp/8/8/8/8/6P1/4R1K1 w - - 0 1",
+            "solutions": [
+              "Re8#"
+            ],
+            "played": "Re8#",
+            "pass": true,
+            "solution_visit_share": 0.625,
+            "solution_rank": 1,
+            "solution_prior": 0.12927056849002838,
+            "solution_prior_sum": 0.12927056849002838
+          },
+          {
+            "case": "scholar's mate",
+            "kind": "mate1",
+            "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 0 1",
+            "solutions": [
+              "Qxf7#"
+            ],
+            "played": "Qe2",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 5,
+            "solution_prior": 0.03618093580007553,
+            "solution_prior_sum": 0.03618093580007553
+          },
+          {
+            "case": "fool's mate",
+            "kind": "mate1",
+            "fen": "rnbqkbnr/pppp1ppp/8/4p3/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 1",
+            "solutions": [
+              "Qh4#"
+            ],
+            "played": "h5",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 16,
+            "solution_prior": 0.00040645725675858557,
+            "solution_prior_sum": 0.00040645725675858557
+          },
+          {
+            "case": "knight mate",
+            "kind": "mate1",
+            "fen": "6rk/6pp/8/6N1/8/8/8/6K1 w - - 0 1",
+            "solutions": [
+              "Nf7#"
+            ],
+            "played": "Nf7#",
+            "pass": true,
+            "solution_visit_share": 0.875,
+            "solution_rank": 1,
+            "solution_prior": 0.19600804150104523,
+            "solution_prior_sum": 0.19600804150104523
+          },
+          {
+            "case": "ladder mate in 2",
+            "kind": "mate2",
+            "fen": "7k/8/8/8/8/8/R7/1R4K1 w - - 0 1",
+            "solutions": [
+              "Ra7",
+              "Rb7"
+            ],
+            "played": "Kh2",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 5,
+            "solution_prior": 0.020941926166415215,
+            "solution_prior_sum": 0.035682630725204945
+          },
+          {
+            "case": "free queen (pawn)",
+            "kind": "capture",
+            "fen": "4k3/8/8/3q4/4P3/8/8/4K3 w - - 0 1",
+            "solutions": [
+              "exd5"
+            ],
+            "played": "exd5",
+            "pass": true,
+            "solution_visit_share": 1.0,
+            "solution_rank": 1,
+            "solution_prior": 0.9892870187759399,
+            "solution_prior_sum": 0.9892870187759399
+          },
+          {
+            "case": "free rook (bishop)",
+            "kind": "capture",
+            "fen": "4k3/8/8/8/3r4/8/5B2/4K3 w - - 0 1",
+            "solutions": [
+              "Bxd4"
+            ],
+            "played": "Bxd4",
+            "pass": true,
+            "solution_visit_share": 1.0,
+            "solution_rank": 1,
+            "solution_prior": 0.9279466271400452,
+            "solution_prior_sum": 0.9279466271400452
+          },
+          {
+            "case": "free queen (knight)",
+            "kind": "capture",
+            "fen": "4k3/8/8/8/8/5q2/8/4NK2 w - - 0 1",
+            "solutions": [
+              "Nxf3"
+            ],
+            "played": "Nxf3",
+            "pass": true,
+            "solution_visit_share": 1.0,
+            "solution_rank": 1,
+            "solution_prior": 0.9862767457962036,
+            "solution_prior_sum": 0.9862767457962036
+          }
+        ],
+        "hit_rate": 0.4166666666666667,
+        "hit_rate_wilson_ci95": [
+          0.19325746190524656,
+          0.6804926643446272
+        ],
+        "ci_note": "Wilson binomial interval; the 12 frozen cases are correlated, so this is a nominal width, not independent-sample evidence"
+      },
+      "64": {
+        "hits": 8,
+        "total": 12,
+        "cases": [
+          {
+            "case": "back-rank rook",
+            "kind": "mate1",
+            "fen": "6k1/5ppp/8/8/8/8/8/R5K1 w - - 0 1",
+            "solutions": [
+              "Ra8#"
+            ],
+            "played": "Ra8#",
+            "pass": true,
+            "solution_visit_share": 0.640625,
+            "solution_rank": 1,
+            "solution_prior": 0.07902269065380096,
+            "solution_prior_sum": 0.07902269065380096
+          },
+          {
+            "case": "back-rank rook (black)",
+            "kind": "mate1",
+            "fen": "r5k1/8/8/8/8/8/5PPP/6K1 b - - 0 1",
+            "solutions": [
+              "Ra1#"
+            ],
+            "played": "Ra1#",
+            "pass": true,
+            "solution_visit_share": 0.640625,
+            "solution_rank": 1,
+            "solution_prior": 0.07902268320322037,
+            "solution_prior_sum": 0.07902268320322037
+          },
+          {
+            "case": "queen corner",
+            "kind": "mate1",
+            "fen": "7k/6pp/8/8/8/8/8/Q5K1 w - - 0 1",
+            "solutions": [
+              "Qa8#"
+            ],
+            "played": "Qf1",
+            "pass": false,
+            "solution_visit_share": 0.015625,
+            "solution_rank": 7,
+            "solution_prior": 0.05081876739859581,
+            "solution_prior_sum": 0.05081876739859581
+          },
+          {
+            "case": "queen back rank",
+            "kind": "mate1",
+            "fen": "6k1/5ppp/8/8/8/8/8/3Q2K1 w - - 0 1",
+            "solutions": [
+              "Qd8#"
+            ],
+            "played": "Qd8#",
+            "pass": true,
+            "solution_visit_share": 0.453125,
+            "solution_rank": 1,
+            "solution_prior": 0.057098813354969025,
+            "solution_prior_sum": 0.057098813354969025
+          },
+          {
+            "case": "rook back rank",
+            "kind": "mate1",
+            "fen": "6k1/5ppp/8/8/8/8/6P1/4R1K1 w - - 0 1",
+            "solutions": [
+              "Re8#"
+            ],
+            "played": "Re8#",
+            "pass": true,
+            "solution_visit_share": 0.8125,
+            "solution_rank": 1,
+            "solution_prior": 0.12927056849002838,
+            "solution_prior_sum": 0.12927056849002838
+          },
+          {
+            "case": "scholar's mate",
+            "kind": "mate1",
+            "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 0 1",
+            "solutions": [
+              "Qxf7#"
+            ],
+            "played": "Qe2",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 8,
+            "solution_prior": 0.03618093580007553,
+            "solution_prior_sum": 0.03618093580007553
+          },
+          {
+            "case": "fool's mate",
+            "kind": "mate1",
+            "fen": "rnbqkbnr/pppp1ppp/8/4p3/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 1",
+            "solutions": [
+              "Qh4#"
+            ],
+            "played": "d5",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 16,
+            "solution_prior": 0.00040645725675858557,
+            "solution_prior_sum": 0.00040645725675858557
+          },
+          {
+            "case": "knight mate",
+            "kind": "mate1",
+            "fen": "6rk/6pp/8/6N1/8/8/8/6K1 w - - 0 1",
+            "solutions": [
+              "Nf7#"
+            ],
+            "played": "Nf7#",
+            "pass": true,
+            "solution_visit_share": 0.90625,
+            "solution_rank": 1,
+            "solution_prior": 0.19600804150104523,
+            "solution_prior_sum": 0.19600804150104523
+          },
+          {
+            "case": "ladder mate in 2",
+            "kind": "mate2",
+            "fen": "7k/8/8/8/8/8/R7/1R4K1 w - - 0 1",
+            "solutions": [
+              "Ra7",
+              "Rb7"
+            ],
+            "played": "Kh2",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 9,
+            "solution_prior": 0.020941926166415215,
+            "solution_prior_sum": 0.035682630725204945
+          },
+          {
+            "case": "free queen (pawn)",
+            "kind": "capture",
+            "fen": "4k3/8/8/3q4/4P3/8/8/4K3 w - - 0 1",
+            "solutions": [
+              "exd5"
+            ],
+            "played": "exd5",
+            "pass": true,
+            "solution_visit_share": 1.0,
+            "solution_rank": 1,
+            "solution_prior": 0.9892870187759399,
+            "solution_prior_sum": 0.9892870187759399
+          },
+          {
+            "case": "free rook (bishop)",
+            "kind": "capture",
+            "fen": "4k3/8/8/8/3r4/8/5B2/4K3 w - - 0 1",
+            "solutions": [
+              "Bxd4"
+            ],
+            "played": "Bxd4",
+            "pass": true,
+            "solution_visit_share": 1.0,
+            "solution_rank": 1,
+            "solution_prior": 0.9279466271400452,
+            "solution_prior_sum": 0.9279466271400452
+          },
+          {
+            "case": "free queen (knight)",
+            "kind": "capture",
+            "fen": "4k3/8/8/8/8/5q2/8/4NK2 w - - 0 1",
+            "solutions": [
+              "Nxf3"
+            ],
+            "played": "Nxf3",
+            "pass": true,
+            "solution_visit_share": 1.0,
+            "solution_rank": 1,
+            "solution_prior": 0.9862767457962036,
+            "solution_prior_sum": 0.9862767457962036
+          }
+        ],
+        "hit_rate": 0.6666666666666666,
+        "hit_rate_wilson_ci95": [
+          0.3906175873976139,
+          0.8618821601026385
+        ],
+        "ci_note": "Wilson binomial interval; the 12 frozen cases are correlated, so this is a nominal width, not independent-sample evidence"
+      },
+      "400": {
+        "hits": 10,
+        "total": 12,
+        "cases": [
+          {
+            "case": "back-rank rook",
+            "kind": "mate1",
+            "fen": "6k1/5ppp/8/8/8/8/8/R5K1 w - - 0 1",
+            "solutions": [
+              "Ra8#"
+            ],
+            "played": "Ra8#",
+            "pass": true,
+            "solution_visit_share": 0.9175,
+            "solution_rank": 1,
+            "solution_prior": 0.07902269065380096,
+            "solution_prior_sum": 0.07902269065380096
+          },
+          {
+            "case": "back-rank rook (black)",
+            "kind": "mate1",
+            "fen": "r5k1/8/8/8/8/8/5PPP/6K1 b - - 0 1",
+            "solutions": [
+              "Ra1#"
+            ],
+            "played": "Ra1#",
+            "pass": true,
+            "solution_visit_share": 0.9175,
+            "solution_rank": 1,
+            "solution_prior": 0.07902268320322037,
+            "solution_prior_sum": 0.07902268320322037
+          },
+          {
+            "case": "queen corner",
+            "kind": "mate1",
+            "fen": "7k/6pp/8/8/8/8/8/Q5K1 w - - 0 1",
+            "solutions": [
+              "Qa8#"
+            ],
+            "played": "Qa8#",
+            "pass": true,
+            "solution_visit_share": 0.7025,
+            "solution_rank": 1,
+            "solution_prior": 0.05081876739859581,
+            "solution_prior_sum": 0.05081876739859581
+          },
+          {
+            "case": "queen back rank",
+            "kind": "mate1",
+            "fen": "6k1/5ppp/8/8/8/8/8/3Q2K1 w - - 0 1",
+            "solutions": [
+              "Qd8#"
+            ],
+            "played": "Qd8#",
+            "pass": true,
+            "solution_visit_share": 0.755,
+            "solution_rank": 1,
+            "solution_prior": 0.057098813354969025,
+            "solution_prior_sum": 0.057098813354969025
+          },
+          {
+            "case": "rook back rank",
+            "kind": "mate1",
+            "fen": "6k1/5ppp/8/8/8/8/6P1/4R1K1 w - - 0 1",
+            "solutions": [
+              "Re8#"
+            ],
+            "played": "Re8#",
+            "pass": true,
+            "solution_visit_share": 0.915,
+            "solution_rank": 1,
+            "solution_prior": 0.12927056849002838,
+            "solution_prior_sum": 0.12927056849002838
+          },
+          {
+            "case": "scholar's mate",
+            "kind": "mate1",
+            "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 0 1",
+            "solutions": [
+              "Qxf7#"
+            ],
+            "played": "Qxf7#",
+            "pass": true,
+            "solution_visit_share": 0.7675,
+            "solution_rank": 1,
+            "solution_prior": 0.03618093580007553,
+            "solution_prior_sum": 0.03618093580007553
+          },
+          {
+            "case": "fool's mate",
+            "kind": "mate1",
+            "fen": "rnbqkbnr/pppp1ppp/8/4p3/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 1",
+            "solutions": [
+              "Qh4#"
+            ],
+            "played": "d5",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 20,
+            "solution_prior": 0.00040645725675858557,
+            "solution_prior_sum": 0.00040645725675858557
+          },
+          {
+            "case": "knight mate",
+            "kind": "mate1",
+            "fen": "6rk/6pp/8/6N1/8/8/8/6K1 w - - 0 1",
+            "solutions": [
+              "Nf7#"
+            ],
+            "played": "Nf7#",
+            "pass": true,
+            "solution_visit_share": 0.975,
+            "solution_rank": 1,
+            "solution_prior": 0.19600804150104523,
+            "solution_prior_sum": 0.19600804150104523
+          },
+          {
+            "case": "ladder mate in 2",
+            "kind": "mate2",
+            "fen": "7k/8/8/8/8/8/R7/1R4K1 w - - 0 1",
+            "solutions": [
+              "Ra7",
+              "Rb7"
+            ],
+            "played": "Kf2",
+            "pass": false,
+            "solution_visit_share": 0.06,
+            "solution_rank": 7,
+            "solution_prior": 0.020941926166415215,
+            "solution_prior_sum": 0.035682630725204945
+          },
+          {
+            "case": "free queen (pawn)",
+            "kind": "capture",
+            "fen": "4k3/8/8/3q4/4P3/8/8/4K3 w - - 0 1",
+            "solutions": [
+              "exd5"
+            ],
+            "played": "exd5",
+            "pass": true,
+            "solution_visit_share": 1.0,
+            "solution_rank": 1,
+            "solution_prior": 0.9892870187759399,
+            "solution_prior_sum": 0.9892870187759399
+          },
+          {
+            "case": "free rook (bishop)",
+            "kind": "capture",
+            "fen": "4k3/8/8/8/3r4/8/5B2/4K3 w - - 0 1",
+            "solutions": [
+              "Bxd4"
+            ],
+            "played": "Bxd4",
+            "pass": true,
+            "solution_visit_share": 0.9925,
+            "solution_rank": 1,
+            "solution_prior": 0.9279466271400452,
+            "solution_prior_sum": 0.9279466271400452
+          },
+          {
+            "case": "free queen (knight)",
+            "kind": "capture",
+            "fen": "4k3/8/8/8/8/5q2/8/4NK2 w - - 0 1",
+            "solutions": [
+              "Nxf3"
+            ],
+            "played": "Nxf3",
+            "pass": true,
+            "solution_visit_share": 1.0,
+            "solution_rank": 1,
+            "solution_prior": 0.9862767457962036,
+            "solution_prior_sum": 0.9862767457962036
+          }
+        ],
+        "hit_rate": 0.8333333333333334,
+        "hit_rate_wilson_ci95": [
+          0.5519636426153274,
+          0.9530358523851776
+        ],
+        "ci_note": "Wilson binomial interval; the 12 frozen cases are correlated, so this is a nominal width, not independent-sample evidence"
+      }
+    }
+  },
+  {
+    "checkpoint": "checkpoints/grown4x64-fixed-v6/checkpoint-100000.pt",
+    "checkpoint_sha256": "5303b4828135d3f4a4824f649fcd30f3e27fafe2503aefa2e71836e1299c61f6",
+    "suite_version": "tactical-v1-12cases",
+    "suite_hash": "f350f791662ce7427642c857a2f7d308a3b2e6fe32c90e140f8a47410797fc5a",
+    "search_delta": {
+      "measurement_search": "Python MCTS, fresh root every move (carried visits 0), no forced playouts, no Dirichlet noise, deterministic argmax-visit move choice after the sampled opening",
+      "training_search": "Rust MCTS with forced playouts (budget 12, uniform floor 4), tree reuse (carried-visit fraction ~0.36-0.42), Dirichlet noise and temperature move choice in self-play",
+      "implication": "arena/tactical/Stockfish numbers measure the net under measurement search at the stated sims, not under the training search that generated the data"
+    },
+    "weights_requested": "both",
+    "weights_variant": "raw",
+    "weights_actual": "raw",
+    "has_ema": true,
+    "games_played": 100000,
+    "c_puct": 0.8,
+    "fpu_reduction": 0.2,
+    "opening_priors": {
+      "b4": 0.00037617021007463336,
+      "e4": 0.0007285579340532422,
+      "d4": 0.022302983328700066,
+      "c4": 0.0016524929087609053,
+      "c3": 0.0025633182376623154,
+      "Nf3": 0.0027666776441037655,
+      "Nc3": 0.005106333643198013
+    },
+    "opening_top": "h4",
+    "start_value": 0.012422114610671997,
+    "uniqueness": [
+      {
+        "case": "back-rank rook",
+        "unique": true,
+        "accepted": [
+          "Ra8#"
+        ],
+        "equally_good": [
+          "Ra8#"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "back-rank rook (black)",
+        "unique": true,
+        "accepted": [
+          "Ra1#"
+        ],
+        "equally_good": [
+          "Ra1#"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "queen corner",
+        "unique": true,
+        "accepted": [
+          "Qa8#"
+        ],
+        "equally_good": [
+          "Qa8#"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "queen back rank",
+        "unique": true,
+        "accepted": [
+          "Qd8#"
+        ],
+        "equally_good": [
+          "Qd8#"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "rook back rank",
+        "unique": true,
+        "accepted": [
+          "Re8#"
+        ],
+        "equally_good": [
+          "Re8#"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "scholar's mate",
+        "unique": true,
+        "accepted": [
+          "Qxf7#"
+        ],
+        "equally_good": [
+          "Qxf7#"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "fool's mate",
+        "unique": true,
+        "accepted": [
+          "Qh4#"
+        ],
+        "equally_good": [
+          "Qh4#"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "knight mate",
+        "unique": true,
+        "accepted": [
+          "Nf7#"
+        ],
+        "equally_good": [
+          "Nf7#"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "ladder mate in 2",
+        "unique": true,
+        "accepted": [
+          "Ra7",
+          "Rb7"
+        ],
+        "equally_good": [
+          "Ra7",
+          "Rb7"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "free queen (pawn)",
+        "unique": true,
+        "accepted": [
+          "exd5"
+        ],
+        "equally_good": [
+          "exd5"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "free rook (bishop)",
+        "unique": true,
+        "accepted": [
+          "Bxd4"
+        ],
+        "equally_good": [
+          "Bxd4"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      },
+      {
+        "case": "free queen (knight)",
+        "unique": true,
+        "accepted": [
+          "Nxf3"
+        ],
+        "equally_good": [
+          "Nxf3"
+        ],
+        "unlisted": [],
+        "not_equally_good": []
+      }
+    ],
+    "by_sims": {
+      "24": {
+        "hits": 5,
+        "total": 12,
+        "cases": [
+          {
+            "case": "back-rank rook",
+            "kind": "mate1",
+            "fen": "6k1/5ppp/8/8/8/8/8/R5K1 w - - 0 1",
+            "solutions": [
+              "Ra8#"
+            ],
+            "played": "Ra7",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 7,
+            "solution_prior": 0.06782426685094833,
+            "solution_prior_sum": 0.06782426685094833
+          },
+          {
+            "case": "back-rank rook (black)",
+            "kind": "mate1",
+            "fen": "r5k1/8/8/8/8/8/5PPP/6K1 b - - 0 1",
+            "solutions": [
+              "Ra1#"
+            ],
+            "played": "Ra2",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 17,
+            "solution_prior": 0.06782426685094833,
+            "solution_prior_sum": 0.06782426685094833
+          },
+          {
+            "case": "queen corner",
+            "kind": "mate1",
+            "fen": "7k/6pp/8/8/8/8/8/Q5K1 w - - 0 1",
+            "solutions": [
+              "Qa8#"
+            ],
+            "played": "Kf2",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 6,
+            "solution_prior": 0.04931355267763138,
+            "solution_prior_sum": 0.04931355267763138
+          },
+          {
+            "case": "queen back rank",
+            "kind": "mate1",
+            "fen": "6k1/5ppp/8/8/8/8/8/3Q2K1 w - - 0 1",
+            "solutions": [
+              "Qd8#"
+            ],
+            "played": "Qd7",
+            "pass": false,
+            "solution_visit_share": 0.2916666666666667,
+            "solution_rank": 2,
+            "solution_prior": 0.07164926826953888,
+            "solution_prior_sum": 0.07164926826953888
+          },
+          {
+            "case": "rook back rank",
+            "kind": "mate1",
+            "fen": "6k1/5ppp/8/8/8/8/6P1/4R1K1 w - - 0 1",
+            "solutions": [
+              "Re8#"
+            ],
+            "played": "Re8#",
+            "pass": true,
+            "solution_visit_share": 0.7083333333333334,
+            "solution_rank": 1,
+            "solution_prior": 0.14759989082813263,
+            "solution_prior_sum": 0.14759989082813263
+          },
+          {
+            "case": "scholar's mate",
+            "kind": "mate1",
+            "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 0 1",
+            "solutions": [
+              "Qxf7#"
+            ],
+            "played": "Qe2",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 6,
+            "solution_prior": 0.02889915555715561,
+            "solution_prior_sum": 0.02889915555715561
+          },
+          {
+            "case": "fool's mate",
+            "kind": "mate1",
+            "fen": "rnbqkbnr/pppp1ppp/8/4p3/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 1",
+            "solutions": [
+              "Qh4#"
+            ],
+            "played": "h5",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 16,
+            "solution_prior": 0.0002822345995809883,
+            "solution_prior_sum": 0.0002822345995809883
+          },
+          {
+            "case": "knight mate",
+            "kind": "mate1",
+            "fen": "6rk/6pp/8/6N1/8/8/8/6K1 w - - 0 1",
+            "solutions": [
+              "Nf7#"
+            ],
+            "played": "Nf7#",
+            "pass": true,
+            "solution_visit_share": 0.875,
+            "solution_rank": 1,
+            "solution_prior": 0.16872212290763855,
+            "solution_prior_sum": 0.16872212290763855
+          },
+          {
+            "case": "ladder mate in 2",
+            "kind": "mate2",
+            "fen": "7k/8/8/8/8/8/R7/1R4K1 w - - 0 1",
+            "solutions": [
+              "Ra7",
+              "Rb7"
+            ],
+            "played": "Kh2",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 7,
+            "solution_prior": 0.015258539468050003,
+            "solution_prior_sum": 0.026232697069644928
+          },
+          {
+            "case": "free queen (pawn)",
+            "kind": "capture",
+            "fen": "4k3/8/8/3q4/4P3/8/8/4K3 w - - 0 1",
+            "solutions": [
+              "exd5"
+            ],
+            "played": "exd5",
+            "pass": true,
+            "solution_visit_share": 1.0,
+            "solution_rank": 1,
+            "solution_prior": 0.9897933006286621,
+            "solution_prior_sum": 0.9897933006286621
+          },
+          {
+            "case": "free rook (bishop)",
+            "kind": "capture",
+            "fen": "4k3/8/8/8/3r4/8/5B2/4K3 w - - 0 1",
+            "solutions": [
+              "Bxd4"
+            ],
+            "played": "Bxd4",
+            "pass": true,
+            "solution_visit_share": 1.0,
+            "solution_rank": 1,
+            "solution_prior": 0.9126104116439819,
+            "solution_prior_sum": 0.9126104116439819
+          },
+          {
+            "case": "free queen (knight)",
+            "kind": "capture",
+            "fen": "4k3/8/8/8/8/5q2/8/4NK2 w - - 0 1",
+            "solutions": [
+              "Nxf3"
+            ],
+            "played": "Nxf3",
+            "pass": true,
+            "solution_visit_share": 1.0,
+            "solution_rank": 1,
+            "solution_prior": 0.9859828352928162,
+            "solution_prior_sum": 0.9859828352928162
+          }
+        ],
+        "hit_rate": 0.4166666666666667,
+        "hit_rate_wilson_ci95": [
+          0.19325746190524656,
+          0.6804926643446272
+        ],
+        "ci_note": "Wilson binomial interval; the 12 frozen cases are correlated, so this is a nominal width, not independent-sample evidence"
+      },
+      "64": {
+        "hits": 8,
+        "total": 12,
+        "cases": [
+          {
+            "case": "back-rank rook",
+            "kind": "mate1",
+            "fen": "6k1/5ppp/8/8/8/8/8/R5K1 w - - 0 1",
+            "solutions": [
+              "Ra8#"
+            ],
+            "played": "Ra8#",
+            "pass": true,
+            "solution_visit_share": 0.546875,
+            "solution_rank": 1,
+            "solution_prior": 0.06782426685094833,
+            "solution_prior_sum": 0.06782426685094833
+          },
+          {
+            "case": "back-rank rook (black)",
+            "kind": "mate1",
+            "fen": "r5k1/8/8/8/8/8/5PPP/6K1 b - - 0 1",
+            "solutions": [
+              "Ra1#"
+            ],
+            "played": "Ra1#",
+            "pass": true,
+            "solution_visit_share": 0.546875,
+            "solution_rank": 1,
+            "solution_prior": 0.06782426685094833,
+            "solution_prior_sum": 0.06782426685094833
+          },
+          {
+            "case": "queen corner",
+            "kind": "mate1",
+            "fen": "7k/6pp/8/8/8/8/8/Q5K1 w - - 0 1",
+            "solutions": [
+              "Qa8#"
+            ],
+            "played": "Qc3",
+            "pass": false,
+            "solution_visit_share": 0.015625,
+            "solution_rank": 7,
+            "solution_prior": 0.04931355267763138,
+            "solution_prior_sum": 0.04931355267763138
+          },
+          {
+            "case": "queen back rank",
+            "kind": "mate1",
+            "fen": "6k1/5ppp/8/8/8/8/8/3Q2K1 w - - 0 1",
+            "solutions": [
+              "Qd8#"
+            ],
+            "played": "Qd8#",
+            "pass": true,
+            "solution_visit_share": 0.59375,
+            "solution_rank": 1,
+            "solution_prior": 0.07164926826953888,
+            "solution_prior_sum": 0.07164926826953888
+          },
+          {
+            "case": "rook back rank",
+            "kind": "mate1",
+            "fen": "6k1/5ppp/8/8/8/8/6P1/4R1K1 w - - 0 1",
+            "solutions": [
+              "Re8#"
+            ],
+            "played": "Re8#",
+            "pass": true,
+            "solution_visit_share": 0.828125,
+            "solution_rank": 1,
+            "solution_prior": 0.14759989082813263,
+            "solution_prior_sum": 0.14759989082813263
+          },
+          {
+            "case": "scholar's mate",
+            "kind": "mate1",
+            "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 0 1",
+            "solutions": [
+              "Qxf7#"
+            ],
+            "played": "Qe2",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 8,
+            "solution_prior": 0.02889915555715561,
+            "solution_prior_sum": 0.02889915555715561
+          },
+          {
+            "case": "fool's mate",
+            "kind": "mate1",
+            "fen": "rnbqkbnr/pppp1ppp/8/4p3/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 1",
+            "solutions": [
+              "Qh4#"
+            ],
+            "played": "d5",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 16,
+            "solution_prior": 0.0002822345995809883,
+            "solution_prior_sum": 0.0002822345995809883
+          },
+          {
+            "case": "knight mate",
+            "kind": "mate1",
+            "fen": "6rk/6pp/8/6N1/8/8/8/6K1 w - - 0 1",
+            "solutions": [
+              "Nf7#"
+            ],
+            "played": "Nf7#",
+            "pass": true,
+            "solution_visit_share": 0.890625,
+            "solution_rank": 1,
+            "solution_prior": 0.16872212290763855,
+            "solution_prior_sum": 0.16872212290763855
+          },
+          {
+            "case": "ladder mate in 2",
+            "kind": "mate2",
+            "fen": "7k/8/8/8/8/8/R7/1R4K1 w - - 0 1",
+            "solutions": [
+              "Ra7",
+              "Rb7"
+            ],
+            "played": "Kh2",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 8,
+            "solution_prior": 0.015258539468050003,
+            "solution_prior_sum": 0.026232697069644928
+          },
+          {
+            "case": "free queen (pawn)",
+            "kind": "capture",
+            "fen": "4k3/8/8/3q4/4P3/8/8/4K3 w - - 0 1",
+            "solutions": [
+              "exd5"
+            ],
+            "played": "exd5",
+            "pass": true,
+            "solution_visit_share": 1.0,
+            "solution_rank": 1,
+            "solution_prior": 0.9897933006286621,
+            "solution_prior_sum": 0.9897933006286621
+          },
+          {
+            "case": "free rook (bishop)",
+            "kind": "capture",
+            "fen": "4k3/8/8/8/3r4/8/5B2/4K3 w - - 0 1",
+            "solutions": [
+              "Bxd4"
+            ],
+            "played": "Bxd4",
+            "pass": true,
+            "solution_visit_share": 1.0,
+            "solution_rank": 1,
+            "solution_prior": 0.9126104116439819,
+            "solution_prior_sum": 0.9126104116439819
+          },
+          {
+            "case": "free queen (knight)",
+            "kind": "capture",
+            "fen": "4k3/8/8/8/8/5q2/8/4NK2 w - - 0 1",
+            "solutions": [
+              "Nxf3"
+            ],
+            "played": "Nxf3",
+            "pass": true,
+            "solution_visit_share": 1.0,
+            "solution_rank": 1,
+            "solution_prior": 0.9859828352928162,
+            "solution_prior_sum": 0.9859828352928162
+          }
+        ],
+        "hit_rate": 0.6666666666666666,
+        "hit_rate_wilson_ci95": [
+          0.3906175873976139,
+          0.8618821601026385
+        ],
+        "ci_note": "Wilson binomial interval; the 12 frozen cases are correlated, so this is a nominal width, not independent-sample evidence"
+      },
+      "400": {
+        "hits": 10,
+        "total": 12,
+        "cases": [
+          {
+            "case": "back-rank rook",
+            "kind": "mate1",
+            "fen": "6k1/5ppp/8/8/8/8/8/R5K1 w - - 0 1",
+            "solutions": [
+              "Ra8#"
+            ],
+            "played": "Ra8#",
+            "pass": true,
+            "solution_visit_share": 0.9,
+            "solution_rank": 1,
+            "solution_prior": 0.06782426685094833,
+            "solution_prior_sum": 0.06782426685094833
+          },
+          {
+            "case": "back-rank rook (black)",
+            "kind": "mate1",
+            "fen": "r5k1/8/8/8/8/8/5PPP/6K1 b - - 0 1",
+            "solutions": [
+              "Ra1#"
+            ],
+            "played": "Ra1#",
+            "pass": true,
+            "solution_visit_share": 0.9,
+            "solution_rank": 1,
+            "solution_prior": 0.06782426685094833,
+            "solution_prior_sum": 0.06782426685094833
+          },
+          {
+            "case": "queen corner",
+            "kind": "mate1",
+            "fen": "7k/6pp/8/8/8/8/8/Q5K1 w - - 0 1",
+            "solutions": [
+              "Qa8#"
+            ],
+            "played": "Qa8#",
+            "pass": true,
+            "solution_visit_share": 0.7175,
+            "solution_rank": 1,
+            "solution_prior": 0.04931355267763138,
+            "solution_prior_sum": 0.04931355267763138
+          },
+          {
+            "case": "queen back rank",
+            "kind": "mate1",
+            "fen": "6k1/5ppp/8/8/8/8/8/3Q2K1 w - - 0 1",
+            "solutions": [
+              "Qd8#"
+            ],
+            "played": "Qd8#",
+            "pass": true,
+            "solution_visit_share": 0.745,
+            "solution_rank": 1,
+            "solution_prior": 0.07164926826953888,
+            "solution_prior_sum": 0.07164926826953888
+          },
+          {
+            "case": "rook back rank",
+            "kind": "mate1",
+            "fen": "6k1/5ppp/8/8/8/8/6P1/4R1K1 w - - 0 1",
+            "solutions": [
+              "Re8#"
+            ],
+            "played": "Re8#",
+            "pass": true,
+            "solution_visit_share": 0.9025,
+            "solution_rank": 1,
+            "solution_prior": 0.14759989082813263,
+            "solution_prior_sum": 0.14759989082813263
+          },
+          {
+            "case": "scholar's mate",
+            "kind": "mate1",
+            "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 0 1",
+            "solutions": [
+              "Qxf7#"
+            ],
+            "played": "Qxf7#",
+            "pass": true,
+            "solution_visit_share": 0.68,
+            "solution_rank": 1,
+            "solution_prior": 0.02889915555715561,
+            "solution_prior_sum": 0.02889915555715561
+          },
+          {
+            "case": "fool's mate",
+            "kind": "mate1",
+            "fen": "rnbqkbnr/pppp1ppp/8/4p3/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 1",
+            "solutions": [
+              "Qh4#"
+            ],
+            "played": "d5",
+            "pass": false,
+            "solution_visit_share": 0.0,
+            "solution_rank": 20,
+            "solution_prior": 0.0002822345995809883,
+            "solution_prior_sum": 0.0002822345995809883
+          },
+          {
+            "case": "knight mate",
+            "kind": "mate1",
+            "fen": "6rk/6pp/8/6N1/8/8/8/6K1 w - - 0 1",
+            "solutions": [
+              "Nf7#"
+            ],
+            "played": "Nf7#",
+            "pass": true,
+            "solution_visit_share": 0.975,
+            "solution_rank": 1,
+            "solution_prior": 0.16872212290763855,
+            "solution_prior_sum": 0.16872212290763855
+          },
+          {
+            "case": "ladder mate in 2",
+            "kind": "mate2",
+            "fen": "7k/8/8/8/8/8/R7/1R4K1 w - - 0 1",
+            "solutions": [
+              "Ra7",
+              "Rb7"
+            ],
+            "played": "Kf2",
+            "pass": false,
+            "solution_visit_share": 0.055,
+            "solution_rank": 7,
+            "solution_prior": 0.015258539468050003,
+            "solution_prior_sum": 0.026232697069644928
+          },
+          {
+            "case": "free queen (pawn)",
+            "kind": "capture",
+            "fen": "4k3/8/8/3q4/4P3/8/8/4K3 w - - 0 1",
+            "solutions": [
+              "exd5"
+            ],
+            "played": "exd5",
+            "pass": true,
+            "solution_visit_share": 1.0,
+            "solution_rank": 1,
+            "solution_prior": 0.9897933006286621,
+            "solution_prior_sum": 0.9897933006286621
+          },
+          {
+            "case": "free rook (bishop)",
+            "kind": "capture",
+            "fen": "4k3/8/8/8/3r4/8/5B2/4K3 w - - 0 1",
+            "solutions": [
+              "Bxd4"
+            ],
+            "played": "Bxd4",
+            "pass": true,
+            "solution_visit_share": 0.99,
+            "solution_rank": 1,
+            "solution_prior": 0.9126104116439819,
+            "solution_prior_sum": 0.9126104116439819
+          },
+          {
+            "case": "free queen (knight)",
+            "kind": "capture",
+            "fen": "4k3/8/8/8/8/5q2/8/4NK2 w - - 0 1",
+            "solutions": [
+              "Nxf3"
+            ],
+            "played": "Nxf3",
+            "pass": true,
+            "solution_visit_share": 1.0,
+            "solution_rank": 1,
+            "solution_prior": 0.9859828352928162,
+            "solution_prior_sum": 0.9859828352928162
+          }
+        ],
+        "hit_rate": 0.8333333333333334,
+        "hit_rate_wilson_ci95": [
+          0.5519636426153274,
+          0.9530358523851776
+        ],
+        "ci_note": "Wilson binomial interval; the 12 frozen cases are correlated, so this is a nominal width, not independent-sample evidence"
+      }
+    }
+  }
+]
